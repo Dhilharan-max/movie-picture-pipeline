@@ -58,4 +58,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build backend Docker image
-        run: docker build -t backend-ci-test starter/backend
+        run: cd starter/backend && docker build --tag mp-backend:latest .
